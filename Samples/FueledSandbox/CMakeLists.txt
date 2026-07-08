@@ -4,6 +4,8 @@ project(FueledSandbox)
 
 set(SOURCE_FILES
     main.cpp
+    FueledSandboxApp.h
+    FueledSandboxApp.cpp
 )
 
 set(LIB_DXCOMPILER "libdxcompiler.so")
