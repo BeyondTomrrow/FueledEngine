@@ -27,6 +27,7 @@ option(USE_LIBCXX "Link WickedEngine to llvm libc++ library - only available wit
 option(WICKED_EDITOR "Build WickedEngine editor" ON)
 option(WICKED_TESTS "Build WickedEngine tests" ON)
 option(WICKED_IMGUI_EXAMPLE "Build WickedEngine imgui example" ON)
+option(FUELED_SANDBOX "Build Fueled sandbox application" ON)
 option(WICKED_ENABLE_IPO "Enable IPO/LTO in non-debug builds" NO)
 option(WICKED_EMBED_SHADERS "Embed shaders into the library" NO)
 option(WICKED_ENABLE_RTTI "Enable RTTI" NO)
@@ -205,6 +206,10 @@ endif()
 
 if (WICKED_LINUX_TEMPLATE)
     add_subdirectory(Samples/Template_Linux)
+endif()
+
+if (FUELED_SANDBOX)
+    add_subdirectory(Samples/FueledSandbox)
 endif()
 
 if (WICKED_WINDOWS_TEMPLATE)
